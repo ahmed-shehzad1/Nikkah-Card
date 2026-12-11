@@ -3,58 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b2027">
+<meta name="theme-color" content="#2a0713">
 <meta property="og:title" content="Shahbaz and Zainab Nikkah Invitation">
 <meta property="og:description" content="You are invited to the Nikkah of Shahbaz Khan and Zainab Khizar, Friday 11 December 2026, Afzal Zakiya Marquee.">
 <title>Shahbaz &amp; Zainab — Nikkah Invitation</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#061318;color:#fbf0dc;font:500 1.2rem/1.55 'Cormorant Garamond',serif;text-align:center}
+body{background:#17030a;color:#fbf0dc;font:500 1.2rem/1.55 'Cormorant Garamond',serif;text-align:center}
 body.locked{overflow:hidden}
-main{max-width:480px;margin:auto;background:#0b2027;overflow:hidden}
+main{max-width:480px;margin:auto;background:#2a0713;overflow:hidden}
 h1,h2,.script{font-family:'Great Vibes',cursive;font-weight:400;color:#e9c98a;line-height:1.15}
 h2{font-size:3rem;margin-bottom:18px}
 .ar{font-family:Amiri,serif;direction:rtl;line-height:2.1}
 img{display:block;width:100%}
 section{position:relative;min-height:100svh;padding:70px 24px;display:flex;flex-direction:column;justify-content:center;align-items:center}
-#gate{position:fixed;inset:0;z-index:9;width:100%;border:0;cursor:pointer;color:#fbf0dc;font:inherit;background:radial-gradient(circle at 50% 40%,#1c4650,#061318 75%);display:grid;place-items:center;transition:clip-path 1.3s cubic-bezier(.7,0,.2,1);clip-path:circle(150% at 50% 50%)}
-#gate.open{clip-path:circle(0 at 50% 50%)}
-#gate svg{grid-area:1/1;height:min(92svh,160vw);fill:none;stroke:#e9c98a;stroke-width:1.2}
-#gate path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .2s ease forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.intro{grid-area:1/1;display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:40px;animation:rise 1.4s .8s both}
-.intro b{font:400 3.8rem/1 'Great Vibes',cursive;color:#e9c98a}
-.intro i{display:block;font-size:.55em;font-style:normal}
-.intro em{font-style:normal;font-weight:600;background:#e9c98a;color:#0b2027;border-radius:40px;padding:12px 30px;margin-top:12px}
-@keyframes rise{from{opacity:0;translate:0 18px}}
-.hero{height:100svh;min-height:620px;padding:0;justify-content:flex-end;background:linear-gradient(#0000 62%,#0b2027 96%),url(scene.svg) center top/cover}
+#gate{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#6d1730,#17030a 78%);color:#e9c98a;transition:opacity 1s,visibility 1s}
+#gate.gone{opacity:0;visibility:hidden}
+#gate>.ar{font-size:1.7rem;margin-bottom:110px}
+.env{position:relative;width:min(86vw,360px);aspect-ratio:10/7;perspective:1000px;filter:drop-shadow(0 28px 30px #0009);transition:translate 1s .7s}
+.env>div{position:absolute;inset:0}
+.env .card{inset:12px 18px;z-index:2;background:radial-gradient(#fffaf0,#f1e0bd);color:#5c1229;border-radius:10px;box-shadow:inset 0 0 0 5px #fffaf0,inset 0 0 0 7px #b8923f;display:flex;flex-direction:column;justify-content:center;transition:transform 1.2s .8s cubic-bezier(.3,.8,.2,1)}
+.card b{font:400 2.5rem/1.15 'Great Vibes',cursive;margin:6px 0}
+.pocket{z-index:3;border-radius:0 0 12px 12px;background:linear-gradient(25deg,#7d1c38 49.8%,#0000 50%) left/50.5% 100% no-repeat,linear-gradient(-25deg,#701731 49.8%,#0000 50%) right/50.5% 100% no-repeat;clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);background-color:#631229}
+.env:before{content:"";position:absolute;inset:0;background:#3d0a19;border-radius:12px}
+.flap{z-index:4;height:58%;bottom:auto!important;background:linear-gradient(#8e2444,#6a142d);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s .15s,z-index 0s .55s}
+#seal{position:absolute;z-index:5;left:50%;top:56%;translate:-50% -50%;width:88px;height:88px;border-radius:50%;border:0;cursor:pointer;color:#4a2a08;font:400 1.9rem 'Great Vibes',cursive;background:radial-gradient(circle at 35% 30%,#fff0bd,#d4a84f 55%,#8e6422);box-shadow:inset 0 0 0 7px #b8893855,0 6px 18px #0008;animation:pulse 2s infinite;transition:opacity .4s,scale .4s}
+@keyframes pulse{50%{scale:1.08}}
+.hint{margin-top:42px;font-style:italic}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .card{transform:translateY(-62%)}
+.open .env{translate:0 50px}
+.open #seal{opacity:0;scale:1.6;animation:none;pointer-events:none}
+.open .hint{opacity:0}
+.hero{height:100svh;min-height:620px;padding:0;justify-content:flex-end;background:linear-gradient(#0000 62%,#2a0713 96%),url(scene.svg) center top/cover}
 .garland{position:absolute;top:0;left:0;transform-origin:top;animation:sway 5s ease-in-out infinite alternate}
 @keyframes sway{from{transform:skewX(-2deg)}to{transform:skewX(2deg)}}
-.hero div{padding:0 20px 48px;text-shadow:0 2px 14px #061318}
+.hero div{padding:0 20px 48px;text-shadow:0 2px 14px #17030a}
 h1{font-size:clamp(4.2rem,22vw,6.4rem)}
 h1 span{display:block;font-size:.5em}
 .lamp{position:absolute;width:62px;top:-10px;transform-origin:top;animation:swing 3.5s ease-in-out infinite alternate}
 @keyframes swing{from{rotate:-5deg}to{rotate:5deg}}
 .arch{width:100%;border-radius:999px 999px 14px 14px;border:2px solid #d9b56b;padding:8px}
 .arch img{border-radius:999px 999px 8px 8px}
-.paper{background:#f8efdd;color:#17343a;border-radius:999px 999px 0 0;padding-top:130px}
+.paper{background:#f8efdd;color:#4a1521;border-radius:999px 999px 0 0;padding-top:130px}
 .paper h2{color:#80602c}
 .paper .ar{font-size:1.7rem;margin-bottom:20px}
 .count{font-size:2.2rem;color:#e9c98a;margin:8px 0 26px}
 .btn{display:block;width:100%;padding:15px;margin-top:12px;border-radius:50px;border:1px solid #e9c98a;color:#e9c98a;text-decoration:none;font-weight:600}
-.btn.fill{background:#e9c98a;color:#0b2027}
-.end{justify-content:flex-end;min-height:80svh;padding:70px 0 0;background:linear-gradient(#0b2027,#17394a 75%,#b9825f)}
+.btn.fill{background:#e9c98a;color:#2a0713}
+.end{justify-content:flex-end;min-height:80svh;padding:70px 0 0;background:linear-gradient(#2a0713,#4a0f22 75%,#b9825f)}
 .end p{padding:0 24px}
 canvas{position:fixed;inset:0;pointer-events:none;z-index:8}
 .fade{opacity:0;translate:0 30px;transition:1s}.fade.in{opacity:1;translate:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
 <body class="locked">
-<audio id="song" src="bismillah.mp3" autoplay loop preload="auto"></audio>
-<button id="gate" aria-label="Open invitation">
-<svg viewBox="0 0 320 560" aria-hidden="true"><path pathLength="1" d="M14 550V210Q14 130 80 112Q86 62 136 60Q150 52 160 22Q170 52 184 60Q234 62 240 112Q306 130 306 210V550Z"/><path pathLength="1" d="M26 538V214Q27 142 90 123Q97 76 140 72Q153 66 160 46Q167 66 180 72Q223 76 230 123Q293 142 294 214V538Z"/></svg>
-<span class="intro"><span class="ar">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</span><span>You are invited to the Nikkah of</span><b>Shahbaz<i>&amp;</i>Zainab</b><span>11 December 2026</span><em>Open invitation</em></span></button>
+<audio id="song" src="bismillah.mp3" loop preload="auto"></audio>
+<div id="gate"><p class="ar">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+<div class="env"><div class="card"><small>The Nikkah of</small><b>Shahbaz<br>&amp; Zainab</b><small>11 December 2026</small></div><div class="pocket"></div><div class="flap"></div>
+<button id="seal" aria-label="Open invitation">S&amp;Z</button></div><p class="hint">Tap the seal to open</p></div>
 <canvas></canvas>
 <main>
 <section class="hero">
@@ -68,10 +76,12 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:8}
 </main>
 <script>
 const $=s=>document.querySelector(s),song=$('#song'),gate=$('#gate');
-const play=()=>song.play().catch(()=>{});
-play();
-['pointerdown','touchend','keydown'].forEach(e=>addEventListener(e,play));
-gate.onclick=()=>{play();gate.classList.add('open');document.body.classList.remove('locked');setTimeout(()=>gate.remove(),1700)};
+$('#seal').onclick=()=>{
+song.muted=true;song.play().catch(()=>{});
+gate.classList.add('open');
+setTimeout(()=>{song.currentTime=0;song.muted=false},2000);
+setTimeout(()=>{gate.classList.add('gone');document.body.classList.remove('locked')},3600);
+};
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date());
 const days=Math.round((Date.parse('2026-12-11')-Date.parse(today))/864e5);
 $('#count').textContent=days>1?days+' days to go':days==1?'Tomorrow':days==0?'Today is the day':'Alhamdulillah, married';
